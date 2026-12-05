@@ -3,88 +3,142 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — Omaha Poker: Friends &amp; Points</title>
+<title>Privacy Policy — Omaha Poker: PLO Offline Game</title>
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; background: #fff; }
   h1 { font-size: 1.6em; }
   h2 { font-size: 1.15em; margin-top: 1.8em; }
   a { color: #0a6; }
   .lede { background: #f4f7f4; border-left: 3px solid #0a6; padding: 12px 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+  td, th { border: 1px solid #ccc; padding: 6px 8px; vertical-align: top; text-align: left; }
 </style>
 </head>
 <body>
-<h1>Privacy Policy for Omaha Poker: Friends &amp; Points</h1>
-<p><em>Last updated: November 19, 2026</em></p>
+<h1>Privacy Policy for Omaha Poker: PLO Offline Game</h1>
+<p><em>Last updated: December 5, 2026 (applies to app version 1.3.1 and later; earlier versions are described at the end)</em></p>
 
-<p class="lede"><strong>Short version:</strong> the game does not ask you to create an account, and it
-does not collect your name, email address, or phone number. An anonymous install id is created
-so the app can deliver notifications and store a few stats. The app shows ads from Google AdMob.
-Depending on your consent choices, AdMob may use the advertising ID to personalise ads. We do not
-sell your data.</p>
+<p class="lede"><strong>Short version:</strong> no account, no name, email or phone number.
+On first launch the game shows a <em>Your data</em> card with two equal buttons, <strong>Allow stats</strong>
+and <strong>No thanks</strong>. Anonymous usage stats (Google Analytics for Firebase) are on from the first launch
+until you turn them off with <em>No thanks</em> or in Profile. Gameplay totals are sent to our server only after you
+allow stats. Ads come from Google AdMob (with Unity Ads as a mediation partner); in the EEA, UK and Switzerland
+Google's consent form asks you first. You can change your choices, see your Install ID and delete your data
+at any time in <em>Profile</em>. We do not sell your data.</p>
 
-<p>Omaha Poker: Friends &amp; Points ("we", "us") is a free-to-play poker game using
-virtual points with no cash value. This policy explains what the Android app with package name
-<code>com.omaha.omaha_poker</code> does with your data.</p>
+<h2>Who is responsible (controller)</h2>
+<p>Michael Orlov, publishing as <strong>Orlov Games</strong> (Israel), is the controller for the data described
+here. Contact: <a href="mailto:micorlov@gmail.com">micorlov@gmail.com</a>. This policy covers the Android app
+<em>Omaha Poker: PLO Offline Game</em> (package <code>com.omaha.omaha_poker</code>).</p>
 
-<h2>Information We Collect</h2>
-<p>The app does not offer Google sign-in and does not ask for your name, email, phone number,
-contacts, photos, or precise location. It does not request a location permission.</p>
-<p>When the device is online, the app sends the following to Google Firebase, under an anonymous
-install id created on the device:</p>
+<h2>The game</h2>
+<p>Omaha Poker is a free poker game for adults (18+) with simulated gambling. All chips are virtual: they
+cannot be bought, sold, cashed out or exchanged for money or anything of value, and there are no in-app
+purchases. Every hand is dealt on your phone.</p>
+
+<h2>What is collected, why, and on what legal basis</h2>
+<table>
+<tr><th>Data</th><th>When</th><th>Purpose</th><th>Legal basis (GDPR)</th></tr>
+<tr><td><strong>Usage stats</strong> via Google Analytics for Firebase: screens (lobby, table…), tables joined and left,
+completed hands, first-hands coach steps, level, achievements, virtual chips earned or spent outside a hand,
+Sit &amp; Go results, the out-of-chips prompt, notification taps, the Analytics app-instance ID, your advertising ID, and device and
+app information Google Analytics collects automatically (model, OS version, app version, language, coarse
+location derived from the IP address).</td>
+<td>On from the first launch until you opt out (<em>No thanks</em> or <em>Profile → Stats</em>). In the EEA/UK/CH
+Google's consent form also applies: if you decline it, analytics storage is denied. Some data may be recorded at
+app start, before your choice there is applied.</td>
+<td>Understand how the game is played and improve it.</td>
+<td>Consent where required (EEA/UK/CH); elsewhere our legitimate interest in improving the game (Art. 6(1)(f)).</td></tr>
+<tr><td><strong>Install record</strong> in Cloud Firestore under an anonymous Firebase sign-in ID (your <em>Install ID</em>):
+app version, platform, device language and country code, time-zone offset, session count, first and last
+seen time, hands played and won, virtual-chip balance and lifetime net, biggest pot, best hand category,
+play time, date of the last hand, notification preferences.</td>
+<td>Only after you tap <em>Allow stats</em>.</td>
+<td>Game statistics for our admin panel, and choosing which players a notification campaign is for.</td>
+<td>Consent (Art. 6(1)(a)).</td></tr>
+<tr><td><strong>Push token</strong> (Firebase Cloud Messaging) with platform and app version, stored under your
+Install ID, and your notification mute switches.</td>
+<td>Only if you allow notifications in the Android permission prompt.</td>
+<td>Deliver the notifications you have left on.</td>
+<td>Performance of the service you asked for (Art. 6(1)(b)); you can switch notifications off in Profile or in Android settings.</td></tr>
+<tr><td><strong>Advertising data</strong> collected by Google AdMob and Unity Ads: advertising ID, IP address (and
+coarse location derived from it), device and app information, ad interactions.</td>
+<td>When ads are requested. In the EEA, UK and Switzerland only after Google's consent form; personalised ads
+only if you consent there.</td>
+<td>Show ads that pay for the free game, measure them and prevent fraud.</td>
+<td>Consent where required (EEA/UK/CH: Art. 6(1)(a)); elsewhere our legitimate interest in funding the free game (Art. 6(1)(f)).</td></tr>
+</table>
+<p>The game does not ask for your name, email, phone number, contacts, photos or precise location and does not
+request a location permission. There is no Google sign-in. The Android <code>AD_ID</code> permission is declared
+because AdMob uses the advertising ID, and Google Analytics may collect it too.</p>
+
+<h2>Data stored only on your phone</h2>
+<p>Your chip balance, hand history, level, statistics, the friends list you type in (names and scores you add;
+it never contacts anyone), settings and your stats choice stay in the app's private storage and are not uploaded.</p>
+
+<h2>Recipients (processors)</h2>
 <ul>
-  <li><strong>Install record:</strong> anonymous Firebase user id, app version, platform, the device locale and its country code, timezone offset, notification preferences, and the last time the app was opened.</li>
-  <li><strong>Push token:</strong> the Firebase Cloud Messaging token for this install, so we can send the notifications you leave enabled.</li>
-  <li><strong>Gameplay counters:</strong> hands played and won, virtual-chip balance and lifetime net, biggest pot, best hand category, play time, and the UTC date of the last hand. These are totals, not a card-by-card history.</li>
-  <li><strong>Analytics:</strong> Google Analytics for Firebase receives the screen you are on (for example lobby or table), tables joined and left, completed hands, the first-hands coach, level, achievements, virtual chips earned or spent outside a hand, Sit &amp; Go results, the out-of-chips prompt, and notification taps. Your player level is stored as an analytics user property.</li>
+<li><strong>Google</strong> (Google Ireland Ltd. / Google LLC): Firebase Authentication (anonymous sign-in only),
+Cloud Firestore, Firebase Cloud Messaging, Google Analytics for Firebase, Google AdMob and Google's consent form
+(User Messaging Platform). <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+<li><strong>Unity Technologies</strong> (Unity Ads), as an ad network inside AdMob mediation. It receives your
+consent signal from Google's consent form. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</li>
+</ul>
+<p>We do not sell or rent personal data and do not share it with anyone else.</p>
+
+<h2>International transfers</h2>
+<p>Google and Unity may process data in the United States and other countries. Transfers from the EEA/UK rely on
+the EU-U.S. Data Privacy Framework where the recipient is certified, and otherwise on the European Commission's
+Standard Contractual Clauses included in the providers' data processing terms. The controller is in Israel,
+which the European Commission recognises as providing adequate protection.</p>
+
+<h2>How long data is kept</h2>
+<ul>
+<li>Install record and push tokens: until you delete them (<em>Profile → Delete my data</em>, or by email).
+A push token is also removed when Firebase reports it is no longer valid.</li>
+<li>Google Analytics event data: for the retention period set in our Analytics property, at most 14 months;
+aggregated reports may be kept longer.</li>
+<li>Advertising data: as described in Google's and Unity's policies.</li>
+<li>Data on your phone: until you delete it (Android Settings → Apps → Storage → Clear data, or uninstall).</li>
 </ul>
 
-<h2>Data Stored On Your Device</h2>
-<p>A larger copy of your game stays in the app's private storage and is not uploaded as a history:</p>
+<h2>Your choices and rights</h2>
 <ul>
-  <li><strong>Gameplay data:</strong> your virtual points balance, hand history, level, and statistics such as hands played and win rate.</li>
-  <li><strong>Friends list:</strong> names and scores you add locally. Adding a friend does not contact that person and does not sync to their device.</li>
-  <li><strong>Preferences:</strong> settings such as sound, language, and text size.</li>
+<li><strong>Stats</strong>: <em>Profile → Stats</em> switches stats on or off at any time. Off stops Google Analytics
+collection and install-record updates straight away. Withdrawing consent does not affect earlier processing.</li>
+<li><strong>Ads</strong>: in the EEA, UK and Switzerland, <em>Profile → Ad privacy</em> reopens Google's consent form.
+You can also reset or delete the advertising ID in Android settings.</li>
+<li><strong>Delete</strong>: <em>Profile → Delete my data</em> deletes your install record and push tokens from our
+server, deletes the anonymous sign-in, resets the Google Analytics app-instance ID on the phone and turns stats off (events already sent to
+Google Analytics expire with the retention period above). Your game progress on the phone stays.</li>
+<li><strong>Other requests</strong>: under the GDPR / UK GDPR you may ask for access to, correction, erasure,
+restriction or portability of your data, and object to processing based on legitimate interest. Email
+<a href="mailto:micorlov@gmail.com">micorlov@gmail.com</a> and include the <em>Install ID</em> shown in Profile
+(there is no account to match a request to). We answer within one month.</li>
+<li><strong>Complaints</strong>: you may complain to the data protection authority where you live or work.</li>
 </ul>
+<p>Stats are voluntary and the game plays exactly the same if you choose <em>No thanks</em>.
+No decisions with legal or similarly significant effects are made automatically about you.</p>
 
-<h2>Advertising</h2>
-<p>This app shows ads from Google AdMob: a banner along the bottom of the screen, and an occasional full-screen ad between hands. There are no in-app purchases. Virtual points cannot be bought, sold, cashed out, or exchanged for anything of value.</p>
-<p><strong>Consent in the EEA, UK and Switzerland.</strong> In these regions the app shows Google's consent form (Google User Messaging Platform) on launch. Until you answer, ads are not requested, and Google Analytics for Firebase stays off (consent signals analytics_storage, ad_storage, ad_user_data and ad_personalization are set to denied). After you answer, those signals follow your choices. Elsewhere, where no consent form is required, analytics are on by default and ads are requested normally. In the EEA, UK and Switzerland, Profile shows an <strong>Ad privacy</strong> row where you can change your choices at any time.</p>
-<p>AdMob may collect and use device identifiers, including the Android advertising ID, and data about which ads are shown and tapped. Where the law requires a choice, the app asks before requesting ads, using Google's consent form. In those regions, Profile includes an <strong>Ad privacy</strong> row that reopens that form. You can also reset or delete the advertising ID in Android settings. What Google does with ad data is described in <a href="https://policies.google.com/technologies/ads">Google's advertising policy</a>. AdMob may infer an approximate location from the IP address; the app itself does not read GPS.</p>
+<h2>Children</h2>
+<p>This game features simulated gambling and is intended for adults aged 18 and over. It is not directed at
+children and we do not knowingly collect data from children. Ad requests are not tagged as child-directed, and ad
+content is limited to a Teen rating.</p>
 
-<h2>Third Parties</h2>
-<p>We do not sell or rent personal data. The services above are Google's:</p>
-<ul>
-  <li>Firebase Authentication (anonymous install id only), Cloud Firestore (the install record), Cloud Messaging, and Google Analytics for Firebase.</li>
-  <li>Google AdMob, as described under Advertising.</li>
-</ul>
+<h2>Responsible play</h2>
+<p>This game is for entertainment only and involves no real-money gambling. Practice or success at social casino
+gaming does not imply future success at real-money gambling.</p>
 
-<h2>Children's Privacy</h2>
-<p>This game features simulated gambling and is intended for adults aged 18 and over.
-It is not directed at children. We do not knowingly collect personal information from children.
-Ad requests are not tagged for child or teen treatment, and ads are limited to content suitable for a Teen rating.</p>
+<h2>Earlier app versions</h2>
+<p>Versions 1.2.9 to 1.3.0 sent usage stats only after you tapped <em>Allow stats</em>.</p>
+<p>Versions before 1.2.9 had no stats switch: they wrote the install record when online, and used Google Analytics
+only where Google's consent form allowed it (always outside the EEA/UK/CH). To delete a record created by those
+versions, update the app and use <em>Profile → Delete my data</em>, or email us.</p>
 
-<h2>Your Rights</h2>
-<p>Depending on where you live (for example under the EU/UK GDPR), you may ask us to access, correct or delete the data we hold about your install, to restrict or object to its processing, and to withdraw consent at any time (use the Ad privacy row in Profile, or email us). You may also complain to your local data protection authority. Our legal bases are your consent for analytics and personalised ads, and our legitimate interest in running the game's notifications and stats.</p>
-
-<h2>Your Control Over Your Data</h2>
-<p>You can remove the on-device data at any time:</p>
-<ul>
-  <li>Go to <strong>Android Settings → Apps → Omaha Poker: Friends &amp; Points → Storage → Clear data</strong>, or</li>
-  <li>Uninstall the app, which deletes its local data, including the anonymous session.</li>
-</ul>
-<p>Clearing data or uninstalling does not automatically delete the anonymous install record already stored in Firebase. To ask us to delete that record, email
-<a href="mailto:micorlov@gmail.com">micorlov@gmail.com</a> with the subject <strong>Delete my Omaha Poker data</strong>.
-There is no account email to match the request to, so include the approximate install date and country if you can. We will delete the install record we can tie to the request within 30 days. See also <a href="delete-account.html">Delete your data</a>.</p>
-
-<h2>Responsible Play</h2>
-<p>This game is for entertainment only and involves no real-money gambling. Practice or
-success at social casino gaming does not imply future success at real-money gambling.</p>
-
-<h2>Changes To This Policy</h2>
-<p>If a future version of the app changes what it collects, this page will be updated and the date above will change.</p>
+<h2>Changes to this policy</h2>
+<p>If the app changes what it collects, this page is updated and the date above changes.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy can be sent to
-<a href="mailto:micorlov@gmail.com">micorlov@gmail.com</a>.</p>
+<p><a href="mailto:micorlov@gmail.com">micorlov@gmail.com</a> · See also <a href="delete-account.html">Delete your data</a>.</p>
 </body>
 </html>
